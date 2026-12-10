@@ -99,6 +99,16 @@
           "description": "Pytania z Modelowania i symulacji systemow baza"
         }
       ]
+    },
+    {
+      "title": "Semestr 7",
+      "files": [
+        {
+          "name": "Systemy mobile",
+          "file": "data/pytaniaSystemyMobilne.json",
+          "description": "Pytania z Systemów Mobilnych(Unit 1,2,3,4,6 + baza z wykładów)"
+        }
+      ]
     }
   ]
 }
