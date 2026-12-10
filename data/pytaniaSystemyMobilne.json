@@ -1,0 +1,1806 @@
+[
+  {
+    "question": "Czy AVD manager służy do stworzenia instancji emulatorów?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy Galileo jest systemem GNSS?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which XML element lets you register an activity with the launcher activity?",
+    "options": [
+      "App-launcher",
+      "Intent-filter",
+      "Launcher-registry",
+      "App-registry"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "IEEE 802.11ax wykorzystuje system MIMO",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What do you use to mark a layout for data binding?",
+    "options": [
+      "<dbinding>",
+      "<binding>",
+      "<data-binding>",
+      "<layout>"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Czy ViewModel może zawierać referencje do Activity, Fragment lub View?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Która metoda udostępnia layout aplikacji jako obiekt w Aktywności?",
+    "options": [
+      "onCreate()",
+      "setContentView()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Który z poniższych elementów jest typu view group?",
+    "options": [
+      "LinearLayout",
+      "TextView"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Bluetooth pracuje na częstotliwości 5 GHz",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy dla obiektu TextView możemy przypisać event onClick()",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What is Android Jetpack?",
+    "options": [
+      "Libraries",
+      "Tools",
+      "All of these",
+      "Documentation"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Czy modulacja OFDM zawiera podnośne?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy NFC możemy wykorzystać do mikropłatności?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Do wyznaczenia pozycji w przestrzeni korzystając z systemów GNSS potrzeba co najmniej 4 satelitów",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy Bluetooth może tworzyć scatternet-y?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Który element UI może być użyty do wyświetlania obrazów w Twojej aplikacji?",
+    "options": [
+      "ImageText",
+      "ImageView"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Satelity na orbicie LEO służą do przekazywania sygnału TV",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy element w ConstraintLayout może zawierać wyłącznie jeden constraint?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Tryb SPS w GPS jest dostępny dla wszystkich",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What is the base class for layouts?",
+    "options": [
+      "ViewCollection",
+      "ViewGroup",
+      "ViewSet",
+      "ViewRoot"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy LinearLayout może zawierać RelativeLayout?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy MVVM jest zalecanym wzorcem projektowania dla systemów Android?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Która z metod jest najlepsza do zachowania stanu aktywności?",
+    "options": [
+      "onPause()",
+      "onStop()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "ScrollView jest grupą widoków, która może zawierać dowolną liczbę widoków lub grup widoków jako swoje dzieci",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which case do you use to create a vector drawable?",
+    "options": [
+      "Drawable Vector",
+      "AndroidVectorDrawable",
+      "AndroidVector",
+      "VectorDrawable"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Czy EditText należy do view group?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Chcąc wywołać aktywność z wykorzystaniem jej nazwy klasy to wykorzystujemy intencję",
+    "options": [
+      "Explicit",
+      "Implicit"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "ZigBee to technologia przekazywania danych dla systemów sensorowych.",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy korzystając z RecyclerView musi stworzyć adapter?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Obracając telefon zachowujemy stan aktywności?",
+    "options": [
+      "Tak",
+      "Nie, trzeba użyć onSaveInstanceState(), by zachować stan aktywności"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy WPA2 zabezpiecza przed włamaniem do sieci przewodowej?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "System GPS jest systemem wykorzystującym satelity geostacjonarne",
+    "options": [
+      "Nie",
+      "Tak"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What method do you use to inflate layouts in fragments?",
+    "options": [
+      "onCreateView()",
+      "onCreateLayout()",
+      "onActivityCreated()",
+      "onInflateLayout()"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Która metoda jest wywoływana jako pierwsza podczas uruchomienia aktywności?",
+    "options": [
+      "onCreate()",
+      "onStart()"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy plik AndroidManifest.xml zawiera informację o nazwie głównej aktywności?",
+    "options": [
+      "Nie",
+      "Tak, pole <activity android:name>"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "What layout do you use for complex screens?",
+    "options": [
+      "ConstraintLayout",
+      "FrameLayout",
+      "LinearLayout",
+      "GridLayout"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Drukarka RFID koduje informacje w tagu podczas drukowania?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which one of these is an Android navigation component?",
+    "options": [
+      "NavController",
+      "NavMaster",
+      "NavSwitcher",
+      "NavCentral"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy tagi semipasywne RFID są wyposażone we własne zasilanie?",
+    "options": [
+      "Nie",
+      "Tak"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy w sieciach bezprzewodowych IEEE 802.11 n stosuje się mechanizm CSMA/CA?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Jeżeli import zaczyna się od androidx, co to oznacza?",
+    "options": [
+      "zaimportowana klasa znajduje się w zewnętrznej bibliotece, która będzie dynamicznie ładowana podczas uruchamiania aplikacji",
+      "zaimportowana klasa jest częścią bibliotek Android Jetpack"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "What do you use to push structured data into a layout?",
+    "options": [
+      "An OnClick method",
+      "Data binding",
+      "Data pushing",
+      "Set text"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy Fragment dziedziczy layout po Activity?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy Logcat w środowisku Android Studio pozwala na wyświetlanie informacji o nie przechwyconym wyjątku z aplikacji?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy klasa Intent może służyć do uruchomienia innej Aktywności?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy wpis <uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\"/> w AndroidManifest.xml wystarczy aby wyświetlić informację o pozwoleniu na lokalizację?",
+    "options": [
+      "Tak",
+      "Nie, samo dodanie uprawnień (permission) nie wystarczy, należy jeszcze zapytać użytkownika o pozwolenie (request)"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy Data Binding pozwala na eliminacje findViewById()?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy framework ROOM Database korzysta z MSSQL?",
+    "options": [
+      "Tak",
+      "Nie, korzysta z SQLite"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy sieci WiFi działają w paśmie ISM?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy technika TDOA pozwala na lokalizację urządzenia klienckiego?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy WiFi 6 działa na 2 pasmach 2.4GHZ oraz 5GHZ?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "CZY IEEE 802.11ax to WiFi 6?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Czy Cell ID to najdokładniejsza lokalizacja w sieciach komórkowych?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Czy HSCSD wykorzystywane jest w GSM?",
+    "options": [
+      "Tak",
+      "Nie"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following variable declarations is valid?",
+    "options": [
+      "var hello: Int?",
+      "String \"hello\" = hello",
+      "val hello = \"hello\"",
+      "hello: String = \"hello\""
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "It is considered best practice to declare a variable that will not change using var instead of val.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following are valid ways to update a variable?",
+    "options": [
+      "total++",
+      "total - 1",
+      "total--",
+      "total = total + 1"
+    ],
+    "correct": [0, 2, 3]
+  },
+  {
+    "question": "In Kotlin, comments can be single or multi-line and are ignored by the compiler.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following is not a data type in Kotlin?",
+    "options": [
+      "String",
+      "Decimal",
+      "Int",
+      "Boolean"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Float also represents a decimal, but is less precise than Double.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "In Kotlin, the entrypoint of a program is the",
+    "options": [
+      "println() statement",
+      "val variable",
+      "main() function",
+      "return statement"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Which of the following are true about function return values?",
+    "options": [
+      "If a function does not specify a return type, the return type is Unit.",
+      "A return value can be stored in a variable.",
+      "Functions with a return type of Unit must include a return statement.",
+      "A return value's type must match the return type of a function."
+    ],
+    "correct": [0, 1, 3]
+  },
+  {
+    "question": "Which of the following are true about functions?",
+    "options": [
+      "Functions can take parameters, or variables as inputs.",
+      "Function parameters are required to have default arguments.",
+      "When calling a function with parameters, the values passed in are called arguments.",
+      "Breaking up your code into separate functions makes your code easier to maintain."
+    ],
+    "correct": [0, 2, 3]
+  },
+  {
+    "question": "With named arguments, you can change the order in which you pass arguments into a function.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What does IDE stand for?",
+    "options": [
+      "Integrated Development Environment",
+      "Independent Design Environment",
+      "Ideal Developer Environment",
+      "Intelligent Design Environment"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following are advantages of using Android Studio?",
+    "options": [
+      "It can help prevent typos and other mistakes in your code.",
+      "It comes with a virtual device called an emulator that can run your app.",
+      "It can show you a real-time preview of how your app will look on-screen while you code.",
+      "It can automatically translate your app into other languages."
+    ],
+    "correct": [0, 1, 2]
+  },
+  {
+    "question": "What is the purpose of using a virtual device, or emulator, in Android Studio?",
+    "options": [
+      "To show a variety of error messages to users",
+      "To experiment with app code safely",
+      "To test your app on a device without having that physical device",
+      "To see what your app looks like in a web browser"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "In Android Studio, what is a project template good for?",
+    "options": [
+      "It causes Android Studio to download files faster.",
+      "It makes getting started on building a new app faster.",
+      "It provides a structure that follows best practices.",
+      "It is the only way to build apps that can be previewed in Android Studio.",
+      "It makes building a new app less error-prone by pre-populating the project with some app code."
+    ],
+    "correct": [1, 2, 4]
+  },
+  {
+    "question": "How do you create a new project in Android Studio?",
+    "options": [
+      "A. Log out of Android Studio, and navigate to your project folder to find instructions.",
+      "B. If you have a project already open, select File > New > New Project from the Android Studio menu.",
+      "C. In the \"Welcome to Android Studio\" window, click \"Start a new Android Studio project.\"",
+      "D. Create a new file on your computer, and title it \"New Android Studio Project.\"",
+      "Both B and C are ways to create a new project in Android Studio.",
+      "None of the above"
+    ],
+    "correct": [4]
+  },
+  {
+    "question": "___ is a function that is used to define a layout in your app using Composable functions.",
+    "options": [
+      "ComponentActivity()",
+      "onCreate()",
+      "DefaultPreview()",
+      "setContent()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "A Compose function requires the @Composable annotation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "A ___ is a Composable that has a background color and can contain other Composables.",
+    "options": [
+      "Color",
+      "Container",
+      "Surface",
+      "Box"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Padding is an example of a",
+    "options": [
+      "Property",
+      "Composable",
+      "Attribute",
+      "Modifier"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which of the following is false about Compose?",
+    "options": [
+      "The Empty Compose Activity template is used to create a simple app.",
+      "Layouts can be viewed in the Preview window, without actually running your app.",
+      "All elements and themes in a Compose app are contained in a Surface.",
+      "Themes, such as GreetingCardTheme allow you to style Composables."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "What is Jetpack Compose?",
+    "options": [
+      "A Modern toolkit to develop Android UI",
+      "Toolkit to design libraries",
+      "Database Interface",
+      "Plugin to build APK"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Composable functions are the basic building block of Compose.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What annotation is used to annotate a Composable function?",
+    "options": [
+      "@Annotation",
+      "@ComposableFunction",
+      "@Composable",
+      "@Preview"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The basic standard layout elements in Compose are",
+    "options": [
+      "Column",
+      "Row",
+      "Text",
+      "Box"
+    ],
+    "correct": [0, 1, 3]
+  },
+  {
+    "question": "What is the tool window for importing, creating, managing, and using resources in your app?",
+    "options": [
+      "Application Manager",
+      "Resource Manager",
+      "Resource Tool",
+      "Layout Manager"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which class is an automatically generated class by Android that contains the IDs of all resources in the project.",
+    "options": [
+      "The Android class",
+      "The Resource class",
+      "The R Class",
+      "The ResourceID class"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Which function is used to load a drawable image resource.",
+    "options": [
+      "The stringResource() function",
+      "The painterResource() function",
+      "The ImageResource() function",
+      "The loadResource() function"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "What is the function parameter used to add accessibility text, used by talkback?",
+    "options": [
+      "accessibilityText",
+      "contentText",
+      "accessibilityDescription",
+      "contentDescription"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "The Box layout stacks the UI elements on top of one another.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What parameter is used to align the child element to the beginning of the parent?",
+    "options": [
+      "Alignment.End",
+      "Alignment.Begin",
+      "Alignment.Start",
+      "Alignment.Top"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The following code will print \"Divisible by 5\" if number is equal to 25: if (number % 10 == 0) { println(\"Divisible by 10\") } else if (number == 5) { println(\"Divisible by 5\") }",
+    "options": [
+      "true",
+      "false"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following conditions are satisfied when x = 5?",
+    "options": [
+      "x == 5",
+      "x in 1..5",
+      "is Int",
+      "x % 5"
+    ],
+    "correct": [0, 1, 2]
+  },
+  {
+    "question": "Which is not a basic concept of object-oriented programming?",
+    "options": [
+      "Abstraction",
+      "Readability",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which are the four visibility modifiers in Kotlin?",
+    "options": [
+      "public, private, protected, abstract",
+      "static, override, internal, external",
+      "private, protected, public, internal",
+      "public, protected, static, internal"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The ___ keyword is used to call a method from the parent class.",
+    "options": [
+      "this",
+      "super",
+      "parent",
+      "self"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "A(n) ___ defines properties or methods that a class needs to implement.",
+    "options": [
+      "Delegate",
+      "Generic type",
+      "Interface",
+      "Subclass"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Which of the following is best represented by a nullable type?",
+    "options": [
+      "The number of followers (0 or more) in a social media app.",
+      "An optional profile picture.",
+      "A username that must be at least one character.",
+      "A unique ID given to every user."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "The ___ operator allows you to call a method only if the object is non-null.",
+    "options": [
+      ".",
+      "!!",
+      "?:",
+      "?."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which is not true of functions in Kotlin?",
+    "options": [
+      "A function can be changed to another data type, and vice versa.",
+      "A function can be returned from another function.",
+      "A function can take another function as a parameter.",
+      "A function has a data type, such as (Int) -> Unit."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "A function literal is another name for a",
+    "options": [
+      "Function type",
+      "Lambda expression",
+      "Function reference",
+      "Trailing lambda"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Use a ___ Composable to display an image",
+    "options": [
+      "Button",
+      "Text",
+      "Image",
+      "Icon"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Alignment.Center centers UI components both horizontally and vertically.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Composable functions can store an object in memory using the ___ composable",
+    "options": [
+      "remember",
+      "Column",
+      "Modifier",
+      "@Composable"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The debugger allows you to inspect variables when code execution has been suspended.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "By using ___ values in a composable function, variables can be made into observables that schedule a recomposition when their value is changed.",
+    "options": [
+      "remember",
+      "Modifier",
+      "@Composable",
+      "mutableStateOf"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "The ___ composable places its children in a vertical sequence.",
+    "options": [
+      "Row",
+      "Box",
+      "Column",
+      "Modifier"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The ___ debugger feature allows you to navigate back up the call stack.",
+    "options": [
+      "Step over",
+      "Step out",
+      "Step into",
+      "Resume program"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Jetpack Compose runs your composables for the first time, during ___ it will keep track of the composables that you call to describe your UI.",
+    "options": [
+      "Initial composition",
+      "Recomposition",
+      "State change",
+      "App termination"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The only way to modify a Composition is through recomposition.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "___ is when Jetpack Compose re-executes the composables that may have changed in response to data changes.",
+    "options": [
+      "Initial composition",
+      "Recomposition",
+      "State change",
+      "App termination"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "___ in an application is any value that can change over time.",
+    "options": [
+      "State",
+      "value",
+      "valueChange",
+      "StateValue"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "___ is a pattern of moving state up to make a component stateless.",
+    "options": [
+      "State change",
+      "State hoisting",
+      "Hoist composition",
+      "Recomposition"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which KeyboardAction property is used to move the focus to the next composable?",
+    "options": [
+      "onDone",
+      "onNext",
+      "onGo",
+      "onSend"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following Kotlin functions is used to round up a Double or Float?",
+    "options": [
+      "kotlin.math.ceilUp()",
+      "kotlin.math.ceil()",
+      "kotlin.math.roundDown()",
+      "kotlin.math.roundUp()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Layout Inspector is a tool in Jetpack Compose that allows you to inspect a Compose layout inside a running app in an emulator or physical device.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "UI tests are stored in the ___ directory.",
+    "options": [
+      "main",
+      "androidTest",
+      "test",
+      "res"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Local tests and UI tests should be annotated with the ___ annotation.",
+    "options": [
+      "@VisibleForTesting",
+      "@Preview",
+      "@Test",
+      "@Composable"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Which of the following is a valid way to define a data class in Kotlin?",
+    "options": [
+      "data class Person(val name: String, val age: Int)",
+      "class Person(val name: String, val age: Int): data",
+      "class Person(val name: String, val age: Int)",
+      "data class Person{val name: String, val age: Int}"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "When using a sealed class, all direct subclasses must be in the same package.",
+    "options": [
+      "true",
+      "false"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "When using generics, the generic data type goes inside",
+    "options": [
+      "[]",
+      "()",
+      "{}",
+      "<>"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "A(n) ___ class is useful when you have a fixed set of values.",
+    "options": [
+      "enum",
+      "sealed",
+      "data",
+      "inherited"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "To create a list object that has the ability to change its size, you would call",
+    "options": [
+      "modifiableListOf()",
+      "immutableListOf()",
+      "listOf()",
+      "mutableListOf()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which of the following are higher-order functions?",
+    "options": [
+      "map",
+      "arrangeBy",
+      "filter",
+      "forEach"
+    ],
+    "correct": [0, 2, 3]
+  },
+  {
+    "question": "Given the following line of code: val colors = listOf(\"Red\", \"Green\", \"Blue\"), which of the following commands will print Blue?",
+    "options": [
+      "println(colors[2])",
+      "println(colors.get(2))",
+      "println(colors.contains(2))",
+      "println(colors.getOrDefaultValue(index = 2, defaultValue = 10))"
+    ],
+    "correct": [0, 1]
+  },
+  {
+    "question": "The programming concept of a class that has only one instance is called a",
+    "options": [
+      "Uniqueness",
+      "Singleton",
+      "Mono-object",
+      "Lambda"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following statements is true regarding sets and maps?",
+    "options": [
+      "A set must contain distinct values and a map's keys must be distinct.",
+      "A set must contain distinct values and a map's keys can contain duplicates.",
+      "A set can contain duplicate values and a map's values can contain duplicate values.",
+      "A set can contain duplicate values and a map's keys must be distinct."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "If you have a variable named records, which is a collection, to determine the number of items it contains, you can call",
+    "options": [
+      "records.length",
+      "records.quantity",
+      "len(records)",
+      "records.size"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Adaptive launcher icons for Android apps consist of a foreground and background vector drawable.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "When building a UI that requires a scrolling list with a variable number of items, which Composable should you use?",
+    "options": [
+      "Column",
+      "Row",
+      "LazyColumn",
+      "Card"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "What file type is used for the launcher icon foreground and background vectors?",
+    "options": [
+      ".txt",
+      ".jpg",
+      ".png",
+      ".xml"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which Composable should you use to create a vertically scrollable grid with an undetermined number of items?",
+    "options": [
+      "LazyColumn",
+      "LazyVerticalGrid",
+      "LazyHorizontalGrid",
+      "Row"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "The Column composable is not a good option for a list of items of unknown quantity because",
+    "options": [
+      "It can only hold a small, finite number of predefined items",
+      "It arranges items vertically",
+      "It provides scrolling by default without any additional code",
+      "It can add content on demand"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The ___ method is used to add content to a LazyColumn Composable.",
+    "options": [
+      "painterResource()",
+      "Modifier.padding()",
+      "items()",
+      "onCreate()"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Which Composable arranges items horizontally?",
+    "options": [
+      "Column",
+      "Card",
+      "Image",
+      "Row"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which Composable arranges items vertically?",
+    "options": [
+      "Column",
+      "Card",
+      "Image",
+      "Row"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Animations in your Android app can:",
+    "options": [
+      "Add visual cues about what's going on in your app.",
+      "Add a polished look to your app.",
+      "Help the user see what changed.",
+      "All of the above."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Spring animation is based on:",
+    "options": [
+      "Start and end values over the specified duration.",
+      "Damping ratio and stiffness.",
+      "Snapshot values specified at different timestamps.",
+      "Interpolation between two keyframe values."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Spring animation is a physics-based animation driven by spring force.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "In the Material theming, the ___ color is the color displayed most frequently across your app's screens and components.",
+    "options": [
+      "primary",
+      "secondary",
+      "surface",
+      "background"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The following file is used to define shapes of components in Compose.",
+    "options": [
+      "Theme.kt",
+      "Color.kt",
+      "Shape.kt",
+      "Colors.kt"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "You can only have one @Preview composable",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "A hex color code starts with a pound (#) character, and is followed by six letters and/or numbers that represent the red, green, and blue (RGB) components of that color.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The ___ file is the file that holds all the information about the theme of the app which is defined through color, shape, and typography.",
+    "options": [
+      "Theme.kt",
+      "Color.kt",
+      "Shape.kt",
+      "Colors.kt"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "___ creates contrast between the Card and the background by adding a shadow to make the app look more realistic and visually interesting?",
+    "options": [
+      "Elevation",
+      "Shape",
+      "Color",
+      "Theme"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "What are reasons that someone may use Dark Theme on their device?",
+    "options": [
+      "It can reduce power usage by a significant amount (depending on the device's screen technology).",
+      "It improves visibility for users with low vision and those who are sensitive to bright light.",
+      "It makes it easier for anyone to use a device in a low-light environment.",
+      "All of the above."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "TalkBack allows a user to navigate an app using switches instead of the touchscreen.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which attribute allows TalkBack to speak a meaningful representation of an image or icon?",
+    "options": [
+      "elevation",
+      "shape",
+      "contentDescription",
+      "style"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "A route is defined with a(n) ___ data type.",
+    "options": [
+      "@Composable function",
+      "NavHost.Route",
+      "String",
+      "NavRoute"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "With a NavHost, you must explicitly specify a starting screen.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "It's considered best practice to not pass a NavHostController to individual composables.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "___ is a composable that manages which screen is displayed based on a given route.",
+    "options": [
+      "NavController",
+      "NavHostController",
+      "NavHost",
+      "ComposableNavigator"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The composable() function called in a NavHost takes which two parameters?",
+    "options": [
+      "Destination content and a route",
+      "A route and composable content",
+      "A path and a composable",
+      "Composable content and an intent."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "You can change the currently displayed route using the ___ method.",
+    "options": [
+      "update()",
+      "composable()",
+      "transition()",
+      "navigate()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "The ___ method removes one or more screens from the backstack.",
+    "options": [
+      "popToStartDestination()",
+      "popBackStack()",
+      "popComposable()",
+      "popToBackStack()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "In a multi-screen app, navigating to a new screen puts it on the bottom of the backstack.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Intent ___ contain additional data passed to an Intent.",
+    "options": [
+      "arguments",
+      "extras",
+      "parameters",
+      "properties"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "StateFlow is a data-holder observable flow that emits the current and new state updates.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following are true about the Back and Up buttons?",
+    "options": [
+      "The Back button is a system button",
+      "The Up button is provided by the system at the bottom of the screen",
+      "The Back button is part of the AppBar",
+      "The Up button in the AppBar automatically navigates to the previous screen.",
+      "The Back button only appears if you use navigation.",
+      "The Up button can be shown or hidden, depending on the current screen."
+    ],
+    "correct": [0, 5]
+  },
+  {
+    "question": "The ___ composable is used to respond to the Back button, with or without a NavHost.",
+    "options": [
+      "BackButton",
+      "BackHandler",
+      "BackNavigator",
+      "BackStack"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following are true about designing for larger screens?",
+    "options": [
+      "Button positioning is more important on larger screen sizes.",
+      "Usually no changes are needed to the UI layout to make the app work well for larger screen sizes.",
+      "Adding another layout to the same screen removes the need to navigate between screens.",
+      "Large screen layouts should avoid placing commonly used buttons in the center of the screen."
+    ],
+    "correct": [0, 2, 3]
+  },
+  {
+    "question": "A ___ is a specific measurement of width or height where an app's layout should change.",
+    "options": [
+      "window class",
+      "layout point",
+      "size bucket",
+      "breakpoint"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "The compact width window size class generally refers to smaller devices, such as phones in portrait mode.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The ___ API makes the implementation of adaptive layouts simpler.",
+    "options": [
+      "SizeClass",
+      "WindowSizeState",
+      "SizeBucket",
+      "WindowSizeClass"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "A navigation rail is often appropriate for ___ width layouts.",
+    "options": [
+      "compact",
+      "standard",
+      "medium",
+      "expanded"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "When building apps with adaptive layouts, you should use a single preview for each screen.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "The list-detail layout requires Back navigation on compact screens, but not on screens where both the list and detail screens are shown at once.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Assume you have a contacts app that displays a list of contacts and has details to show for each contact. What are appropriate ways to adapt the UI to different screen sizes?",
+    "options": [
+      "Use the list-detail layout to show one pane or two panes side-by-side depending on the available width of the screen.",
+      "The list items should take up the full width of the screen, regardless of how narrow or wide the screen is.",
+      "The Up button should always be shown within the app and clicking the button should exit the app.",
+      "When rotating the device, the selected item in the list (and the corresponding details of that item shown) should be reset to the first item in the list.",
+      "It's required to use the Jetpack Navigation Component to make the UI responsive to different screen sizes."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Tests can be configured to run only test functions with custom annotations by configuring the",
+    "options": [
+      "module",
+      "package",
+      "instrumentation class",
+      "instrumentation arguments"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which of the following statements are true about relational databases and SQLite?",
+    "options": [
+      "Referencing one table's primary key in another table lets you model relationships between tables.",
+      "A SQLite database consists of columns, which consist of tables and rows.",
+      "Every data table must have at least one foreign key.",
+      "Rows contain the individual items in the database."
+    ],
+    "correct": [0, 3]
+  },
+  {
+    "question": "It is optional to end a SQL statement with a semicolon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "If you want to calculate the sum of all values for a database column, what do you use?",
+    "options": [
+      "Aggregate function",
+      "WHERE clause",
+      "DISTINCT keyword",
+      "LIMIT clause"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which SELECT statement returns the number of unique email addresses for messages in the spam folder?",
+    "options": [
+      "SELECT COUNT(DISTINCT folder) FROM email WHERE spam != sender;",
+      "SELECT DISTINCT COUNT(sender) FROM email WHERE folder = 'spam';",
+      "SELECT COUNT(DISTINCT sender) FROM email WHERE folder = 'spam';",
+      "SELECT DISTINCT COUNT('spam') FROM email WHERE sender = folder;"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The SQL statement SELECT * FROM contacts WHERE name LIKE '%Milton' returns all rows where the value of the name column begins with Milton.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following statements are true about GROUP BY and ORDER BY ?",
+    "options": [
+      "The ORDER BY clause comes before the GROUP BY clause.",
+      "In an ORDER BY clause, ascending order is the default.",
+      "If a query contains a GROUP BY clause, it overrides the ORDER BY clause.",
+      "ORDER BY and GROUP BY clauses can both accept multiple columns."
+    ],
+    "correct": [1, 3]
+  },
+  {
+    "question": "The WHERE condition NOT read = false and the WHERE condition read != true are equivalent.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "The LIMIT clause LIMIT 30 SKIP 60 returns:",
+    "options": [
+      "60 rows",
+      "Rows 31 through 60",
+      "Rows 61 through 90",
+      "90 rows"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "An UPDATE statement uses a ___ clause to assign values for columns.",
+    "options": [
+      "WHERE",
+      "SET",
+      "ASSIGN",
+      "LIKE"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "UPDATE and DELETE statements can include a WHERE clause and can affect multiple rows.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following statements is not true about the @Query annotation?",
+    "options": [
+      "The @Query annotation is used with a method in the DAO.",
+      "The @Query annotation corresponds to a SELECT query.",
+      "The @Query annotation can pass arguments into a SQL statement by preceding their name with a colon.",
+      "The @Query annotation can only be used with a suspend function."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Which of the following statements are true about the DAO?",
+    "options": [
+      "DAO functions use annotations like @Insert and @Update that correspond to an operation on the database.",
+      "DAO functions can return a flow.",
+      "Instances of DAO classes are referenced in the AppDatabase class.",
+      "All of the above"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "The Database class, inheriting from the RoomDatabase class, is responsible for",
+    "options": [
+      "Instantiating the database and providing access to the DAO.",
+      "Representing individual data tables.",
+      "Defining functions that map to SQL statements, such as SELECT queries.",
+      "Provides data to the UI."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The purpose of the DAO is to:",
+    "options": [
+      "Hold reference to the view models and the database.",
+      "Define functions that map to SQL statements, such as SELECT, and INSERT queries.",
+      "Provide a factory method to create a database instance.",
+      "Create a new database instance."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Why do you need to use the synchronized() function when you create the database?",
+    "options": [
+      "It lets you create multiple copies of the database.",
+      "It lets you safely access the code from multiple threads at once.",
+      "It is used to avoid race conditions.",
+      "It ensures only one thread can enter the block of code at once."
+    ],
+    "correct": [1, 2, 3]
+  },
+  {
+    "question": "You can use the @Insert and @Delete annotations without providing a SQL statement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Select all the statements that are true about the Database Inspector:",
+    "options": [
+      "It lets you inspect, query, and modify your app's databases while your app is running.",
+      "It is especially useful for database debugging.",
+      "It works with other SQLite libraries that you bundle with your app.",
+      "It works with plain SQLite and with libraries built on top of SQLite, such as Room."
+    ],
+    "correct": [0, 1, 3]
+  },
+  {
+    "question": "Entities represent individual data tables in the Room database.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which of the following statement is not true about the primary key:",
+    "options": [
+      "You can use the primary key to uniquely identify every record/entry in your database tables.",
+      "After you assign the primary key, you cannot modify it.",
+      "Room generates an incrementing primary key value for each entity by default.",
+      "The primary key represents the entity object as long as it exists in the database."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "The implementations of DataStore are:",
+    "options": [
+      "Proto",
+      "Preferences",
+      "Room",
+      "SQLite"
+    ],
+    "correct": [0, 1]
+  },
+  {
+    "question": "The Preferences DataStore uses a predefined schema.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which function does DataStore provide to modify the DataStore?",
+    "options": [
+      "preferencesDataStore()",
+      "updatePreferences()",
+      "edit()",
+      "map()"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Preferences DataStore uses keys to access stored values.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Which exception can occur when you attempt to read from a Preferences DataStore?",
+    "options": [
+      "IllegalArgumentException",
+      "IOException",
+      "IllegalStateException",
+      "NumberFormatException"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which method is first called when the app no longer has focus?",
+    "options": [
+      "onPause()",
+      "onStart()",
+      "onCreate()",
+      "onStop()"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "After ___, the app is no longer visible on screen.",
+    "options": [
+      "onPause()",
+      "onStart()",
+      "onCreate()",
+      "onStop()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Use ___ to write a debug message. This method takes two arguments: the log tag and the log message.",
+    "options": [
+      "Log.i()",
+      "Log.d()",
+      "Log.e()",
+      "Log.w()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "To save a value that needs to survive a configuration change, declare its variables with ___.",
+    "options": [
+      "MutableState{}",
+      "rememberSaveable{}",
+      "remember{}",
+      "State Hoisting"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "The separation of concerns design principle states that the app should be divided into classes, each with separate responsibilities.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "The UI is what the user sees, while the UI state is what the app says they should see.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "According to the recommended app architecture, each application should have at least the following two layers:",
+    "options": [
+      "The domain layer and the data layer",
+      "The UI layer and the data layer",
+      "Repository layer and the UI layer",
+      "The domain layer and the UI layer"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Which of the following configurations should be added to the build.gradle file to add dependencies for the unit test source code?",
+    "options": [
+      "implementation",
+      "testImplementation",
+      "debugImplementation",
+      "androidTestImplementation"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Unit tests are executed on an Android device or emulator.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "To handle conflicts when inserting into a database, you can pass a(n) ___ parameter, such as IGNORE, to the @Insert annotation.",
+    "options": [
+      "onConflict",
+      "conflictStrategy",
+      "onError",
+      "ignoreConflict"
+    ],
+    "correct": [0]
+  }
+]
