@@ -1,0 +1,679 @@
+[
+  {
+    "question": "Jak poprawnie wyśrodkować obrazek w HTML 5?",
+    "options": [
+      "<center><img src=\" ... \"></center>",
+      "<img src=\" ... \" style=\"display: block; margin: 0 auto;\">",
+      "<img src-\" ... \" style=\"margin-left: 0; margin-right: 0\">",
+      "Wszystkie powyższe odpowiedzi są poprawne i aktualne w HTML 5."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Wskaż wynik porównania: NaN == NaN",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "undefined"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Wykonano fragment kodu: let a = 1; { let a = 2; } console.log(a); Jaka wartość zmiennej a zostanie wydrukowana?",
+    "options": [
+      "1",
+      "2",
+      "null",
+      "undefined"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Która metoda pozwoli wybrać z tekstu fragmenty wyrażeniem regularnym?",
+    "options": [
+      "test()",
+      "match()",
+      "exec()",
+      "preg_match()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Wykonano kod: let a = false; let i = 0; if (a) console.log(\"Increasing i\"); i += 1; console.log(i); Jaka wartość zmiennej i została wydrukowana?",
+    "options": [
+      "0",
+      "1",
+      "false",
+      "brak poprawnej odpowiedzi"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Spójrz na kod: console.log(\"tata\".replace(\"/t/\", \"m\")); Jaki napis zostanie wydrukowany?",
+    "options": [
+      "tata",
+      "mama",
+      "tama",
+      "mata"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Jaka wartość zostanie przypisana do a i b? a = (null || \"user\"); b = (\"Karl\" || \"user\");",
+    "options": [
+      "a: null, b: Karl",
+      "a: user, b: Karl",
+      "a: null, b: user",
+      "a: user, b: user"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Napisano program przetwarzający dane z pliku CSV. Dla 100 kopii rekordu aplikacja działa poprawnie, a przy 1 milionie kopii wykonywanie aplikacji zostaje przerwane w połowie. Wskaż najprawdopodobniejszą przyczynę:",
+    "options": [
+      "kod jest niepoprawny semantycznie;",
+      "pliki przetwarzane przez PHP mają limit 100 tysięcy rekordów;",
+      "administrator skonfigurował zbyt mały rozmiar pamięci dla procesu;",
+      "kod wykorzystuje znaczniki <? , a w konfiguracji opcja short_open_tag jest wyłączona."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Jaka wartość zostanie przypisana do zmiennej $a: $a = 2 <=> 1;",
+    "options": [
+      "wartość -1",
+      "wartość 0",
+      "wartość 1",
+      "wartość 2"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Jaka wartość zostanie przypisana do zmiennej $a: $a = $_REQUEST['page'] ?? 1; przy wywołaniu: http://localhost/index.php?offset=12",
+    "options": [
+      "wartość null, wygenerowane ostrzeżenie",
+      "wartość 1, wygenerowane ostrzeżenie",
+      "wartość 1, bez ostrzeżeń",
+      "wartość 12, bez ostrzeżeń"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Wykonano kod: define(\"ABC\", \"X\"); echo '1: ' . ABC . ', 2: ' . abc; Jaki jest efekt wykonania kodu?",
+    "options": [
+      "wyświetlono 1: X, 2: abc i wygenerowano ostrzeżenie",
+      "wyświetlono 1: X, 2: abc i nie wygenerowano ostrzeżenia",
+      "wyświetlono 1: ABC, 2: X i wygenerowano ostrzeżenie",
+      "wyświetlono 1: ABC, 2: X i nie wygenerowano ostrzeżenia"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Wykonano kod: function add($a, $b) { return $a + $b; } $c = (add(1, 2) ?: null); Jaka wartość została przypisana do zmiennej $c?",
+    "options": [
+      "Wartość 3. Funkcja add() została wykonana 1 raz.",
+      "Wartość 3. Funkcja add() została wykonana 2 razy.",
+      "Wartość null. Funkcja add() została wykonana 1 raz.",
+      "Wartość null. Funkcja add() została wykonana 2 razy."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Wskaż zestaw oprogramowania prawidłowy dla posadowienia produkcyjnego sklepu zbudowanego w PHP, obsługującego bardzo wielu użytkowników jednocześnie:",
+    "options": [
+      "PHP, wbudowany serwer PHP, SQLite;",
+      "PHP, wbudowany serwer PHP, MySQL;",
+      "PHP, Apache, SQLite;",
+      "PHP, Apache, MySQL."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Tradycyjnie na serwerach dedykowanych:",
+    "options": [
+      "aplikacje typu NGINX, APACHE, PHP instaluje się każdy na osobnej maszynie;",
+      "instaluje się aplikacje typu NGINX / APACHE, a w nich konteneryzację Docker;",
+      "instaluje się cały zestaw aplikacji LAMP lub LEMP, a na nich serwuje wytworzone oprogramowanie;",
+      "instaluje się cały zestaw aplikacji LAMP lub LEMP, a wytworzone oprogramowanie hostuje się na osobnym hostingu."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Które pliki i katalogi związane z Composer należy zapisywać do systemu kontroli wersji?",
+    "options": [
+      "tylko composer.json",
+      "composer.json i composer.lock",
+      "tylko package.json",
+      "package.json i package-lock.json"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Która metoda klasy Symfony\\Component\\HttpFoundation\\Request umożliwia pobranie wartości z tablicy $_GET?",
+    "options": [
+      "$request->get ('foo', 'bar')",
+      "$request->request->get ('foo', 'bar')",
+      "$request->query->get ('foo', 'bar')",
+      "$request->post->get ('foo', 'bar')"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "W projekcie nie przewiduje się aktualizacji wersji Symfony przez co najmniej rok. Którą wersję wybrać?",
+    "options": [
+      "CURRENT",
+      "MASTER",
+      "LTS",
+      "DEV"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Wykonano kod: $location = new Location(); $form = $this->createForm(LocationType::class, $location); $form->handleRequest($request); W jaki sposób pobrać do zmiennej $location wartości wysłane w formularzu?",
+    "options": [
+      "$location = $form->fill()",
+      "$location = $form->getAll()",
+      "$location = $form->handle()",
+      "wartości do $location wstawiane są automatycznie"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Która z ról jest niepoprawna w hierarchii ról w Symfony?",
+    "options": [
+      "ROLE_ADMIN",
+      "ROLE_USER",
+      "ROLE_PRINT_LIST",
+      "wszystkie powyższe role są poprawne"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "W jaki sposób sprawdzić poprawność encji w serwisach?",
+    "options": [
+      "$validator->getErrors()",
+      "$validator->isValid()",
+      "$form->isValid()",
+      "$validator->validate()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Jaki będzie wynik działania kodu? $location = $locationRepository->find(1); $location->setName(\"Szczecin\"); $entityManager->flush();",
+    "options": [
+      "do bazy danych zapisany zostanie nowy wpis w tabeli location o nazwie Szczecin",
+      "istniejący w bazie danych wpis zostanie zaktualizowany w tabeli location;",
+      "istniejący w bazie danych wpis zostanie skasowany z tabeli location;",
+      "nic się nie zapisze do bazy danych"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Która sekcja w pliku security.yaml odpowiada za ograniczenie dostępu do wskazywanych ścieżek URL?",
+    "options": [
+      "firewall",
+      "firewalls",
+      "access_control",
+      "role_hierarchy"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Jak na poziomie modelu ustawiane są relacje w Eloquent?",
+    "options": [
+      "poprzez adnotacje nad właściwościami obiektów modelu",
+      "poprzez metody modelu zwracające specjalne metody typu hasMany()",
+      "poprzez gettery getRelation(Relacja :: class)",
+      "żadne z powyższych"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Warunkowe renderowanie znaczników może odbywać się w JSX w React poprzez:",
+    "options": [
+      "zastosowanie dyrektywy *rxlf;",
+      "zastosowanie atrybutu r-if;",
+      "zastosowanie operatorów warunkowych ( ?: , &&, | | ) wewnątrz interpolowanego wyrażenia;",
+      "zastosowanie konstrukcji if {} else {} wewnątrz interpolowanego wyrażenia."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Jaki wzorzec projektowy przedstawiony jest na diagramie? (AbstractDuckFactory -> AnimalDuckFactory / ToyDuckFactory -> AbstractDuck)",
+    "options": [
+      "Simple Factory",
+      "Factory Method",
+      "Abstract Factory",
+      "Strategy"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Która grupa wzorców projektowych opisuje sposoby dodawania funkcjonalności do istniejących obiektów?",
+    "options": [
+      "kreacyjne",
+      "behawioralne",
+      "strukturalne",
+      "architektoniczne"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "W Google Images Search można wskazać typy licencji obrazków: 1. Z dowolną licencją, 2. Oznaczone do ponownego wykorzystania z modyfikacją, 3. Oznaczone do ponownego wykorzystania, 4. Oznaczone do ponownego wykorzystania w celach niekomercyjnych z modyfikacją, 5. Oznaczone do ponownego wykorzystania w celach niekomercyjnych. Które z powyższych można wykorzystać do wstawienia na witrynę WWW przedsiębiorstwa?",
+    "options": [
+      "(1)",
+      "(2), (3)",
+      "(4), (5)",
+      "(2), (3), (4), (5)"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Z wykorzystaniem jakich znaczników tworzone są listy wypunktowane?",
+    "options": [
+      "ol do listy i li do pozycji listy",
+      "ul do listy i li do pozycji listy",
+      "list do listy i ol do pozycji listy",
+      "list do listy i ul do pozycji listy"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Który znacznik służy do umieszczania obrazków w HTML:",
+    "options": [
+      "<image>",
+      "<img>",
+      "<figure>",
+      "<media>"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Jaką właściwość i wartość należy wykorzystać do ustawienia przezroczystości obrazka na 25% (nieprzezroczysty w 75%)?",
+    "options": [
+      "transparency: 0.25",
+      "transparency: 0.75",
+      "opacity: 0.25",
+      "opacity: 0.75"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Wykonano kod z ramki: let a = false; let i = 0; if (a) console.log(\"Increasing i\"); i += 1; console.log(i); Jaka wartość zmiennej i została wydrukowana?",
+    "options": [
+      "0",
+      "1",
+      "false",
+      "brak poprawnej odpowiedzi"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Wskaż wynik porównania: \"Artur\" < \"Zorro\"",
+    "options": [
+      "true",
+      "false",
+      "null",
+      "undefined"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Wykonano kod z ramki: let a = \"5\"; let b = 1; console.log(a + b); Jaka wartość została wydrukowana?",
+    "options": [
+      "5",
+      "1",
+      "6",
+      "51"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Jak policzyć liczbę znaków w ciągu tekstowym?",
+    "options": [
+      "\"abc\".length",
+      "\"abc\".length()",
+      "length(\"abc\")",
+      "count(\"abc\")"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Które linie z kodu wyświetlą napis \"Hello World!\"? let hello = 'Hello'; let world = 'World!'; (1) console.log(hello + ' ' + world); (2) console.log(hello . ' ' . world); (3) console.log(\"${hello} ${world}\"); (4) console.log(`${hello} ${world}`); (5) console.log(\"$hello $world\"); (6) console.log(`$hello $world`);",
+    "options": [
+      "(1), (3)",
+      "(2), (4)",
+      "(1), (5)",
+      "(1), (4)"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Który ze sposobów pozwoli wyświetlić wartość właściwości \"discount price\" obiektu fruit?",
+    "options": [
+      "console.log(fruit[\"discount price\"])",
+      "console.log(fruit.discount price)",
+      "console.log(fruit.\"discount price\")",
+      "console.log(fruit->discount price)"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Określ typ zmiennej $a po wykonaniu poniższego kodu: $a = 123; $a = 'true';",
+    "options": [
+      "Boolean - wartość prawda",
+      "Boolean - wartość 1",
+      "String - wartość true",
+      "Kod nie wykona się, ponieważ przypisane wartości są różnych typów"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Które z poniższych wyrażeń oznaczają poprawny komentarz w PHP: 1) // 2) % 3) # 4) /* ... */ 5) /** ... */ 6) ;",
+    "options": [
+      "(1), (3), (4), (5)",
+      "(1), (3), (4), (6)",
+      "(2), (4), (5), (6)",
+      "Wszystkie odpowiedzi są poprawne."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Administrator chce skonfigurować serwer w taki sposób, aby informacje o błędach i ostrzeżeniach były zapisywane do logów, ale nie były wyświetlane na stronie. Wskaż poprawne ustawienia:",
+    "options": [
+      "error_reporting = E_ERROR_AND_WARNING; display_errors = Off;",
+      "error_reporting = E_ERROR_AND_WARNING; hide_errors = On;",
+      "error_reporting = E_ALL; display_errors = Off;",
+      "error_reporting = E_ALL; hide_errors = On;"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Wykonano kod: $orderStatuses = ['new', 'in progress', 'shipped']; $orderStatuses[] = 'ready for shipment'; $orderStatuses[2] = 'complete'; Pod jakim indeksem i w jakiej kolejności znajduje się wpis ready for shipment?",
+    "options": [
+      "Indeks 0, jako pierwszy element tablicy.",
+      "Indeks 0, jako ostatni element tablicy.",
+      "Indeks 3, jako pierwszy element tablicy.",
+      "Indeks 3, jako ostatni element tablicy."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Wykonano kod: $a = 1; switch ($a) { case 1: echo $a; case 2: echo $a; case 3: echo $a; default: echo 'x'; } Jaki tekst został wydrukowany?",
+    "options": [
+      "1",
+      "111",
+      "123x",
+      "111x"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Napisano bibliotekę funkcji wykorzystywanych w programie (plik lib.php). Do każdego pliku w tym programie dołączono następnie ten plik biblioteki. Jakiej konstrukcji należało użyć?",
+    "options": [
+      "include()",
+      "include_once()",
+      "require()",
+      "require_once()"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Jak usunąć ciasteczko w PHP?",
+    "options": [
+      "setcookie() z czasem w przeszłości",
+      "deleteCookie()",
+      "delete $_COOKIE['abc']",
+      "unset($_COOKIES['abc'])"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Użytkownik jest zalogowany w systemie. Następnie wykonano kod: session_destroy(); // pierwsza linia skryptu. Jaki jest wynik działania kodu?",
+    "options": [
+      "Użytkownik wylogowany natychmiastowo. Usunięcie danych użytkownika z sesji już w bieżącym wykonaniu skryptu.",
+      "Użytkownik wylogowany. Dane użytkownika dostępne w zmiennych sesji do końca bieżącego wykonania skryptu.",
+      "Użytkownik wylogowany. Dane sesji zostaną usunięte w losowym momencie wykonania skryptu przez Garbage Collector.",
+      "Użytkownik pozostaje zalogowany."
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Czym różni się funkcja fwrite() od file_put_contents()?",
+    "options": [
+      "Tylko nazwą, działanie jest takie samo.",
+      "Funkcja file_put_contents() operuje na identyfikatorach zasobów, a fwrite() na nazwach plików.",
+      "Funkcja fwrite() operuje na identyfikatorach zasobów, a file_put_contents() na nazwach plików.",
+      "Funkcja fwrite() zapisuje cały tekst dokumentu, a file_put_contents() tylko określoną liczbę znaków."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Która metoda HTTP służy do zastąpienia całości istniejącej encji w systemie:",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "PATCH"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Która metoda HTTP służy do zastąpienia fragmentu istniejącej encji w systemie:",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "PATCH"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Co musi zwracać akcja kontrolera w Symfony?",
+    "options": [
+      "Obiekt klasy Request.",
+      "Obiekt klasy Response.",
+      "Szablon TWIG lub JSON.",
+      "Nazwę szablonu."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób do akcji kontrolera w Symfony przekazać wartość domyślną parametru?",
+    "options": [
+      "Poprzez określenie wartości domyślnej w parametrze w ścieżce, np. /blog/{page=2}",
+      "Poprzez parametr defaults w konfiguracji Routingu.",
+      "Poprzez przekazanie odpowiedniej wartości w deklaracji metody akcji kontrolera, np. funAction($page = 2){..}",
+      "Żadne z powyższych."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób w szablonie TWIG wygenerować ścieżkę względną do innej podstrony?",
+    "options": [
+      "Poprzez funkcję url().",
+      "Poprzez funkcję path().",
+      "Poprzez funkcję link().",
+      "Poprzez funkcję route()."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób w routingach Symfony wskazać wersję językową odpowiedzi do wyświetlenia?",
+    "options": [
+      "Poprzez parametr _locale.",
+      "Poprzez parametr _lng.",
+      "Poprzez parametr _language.",
+      "Poprzez parametr _trans."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "W jaki sposób skasować encję w Symfony / Doctrine?",
+    "options": [
+      "$encja->delete()",
+      "$encja->remove()",
+      "$entityManager->delete($encja)",
+      "$entityManager->remove($encja)"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Wskaż zdanie prawdziwe:",
+    "options": [
+      "System WSL 2 oparty jest o lekką maszynę wirtualną.",
+      "System WSL 2 oparty jest o maszynę wirtualną VMware.",
+      "System WSL 2 oparty jest o maszynę wirtualną VirtualBox.",
+      "System WSL 2 oparty jest o zestaw przetłumaczonych natywnych instrukcji jądra."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Która komenda utworzy tymczasowy kontener z dystrybucją CentOS 8 i pozwoli pracować w konsoli bash?",
+    "options": [
+      "docker run --rm -ti centos:8 bash",
+      "docker run --rm centos:8 bash",
+      "docker exec --rm -ti centos:8 bash",
+      "docker exec --rm centos:8 bash"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Która metoda klasy Symfony\\Component\\HttpFoundation\\Request umożliwia pobranie ścieżki wywołania skryptu na stronie?",
+    "options": [
+      "$request->getPathInfo()",
+      "$request->getQuery()",
+      "$request->getQueryString()",
+      "$request->getExecutionString()"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Kontroler odpowiada za:",
+    "options": [
+      "wyświetlanie danych odpowiedzi;",
+      "pobieranie danych z bazy danych;",
+      "przetwarzanie danych wejściowych i przygotowanie odpowiedzi;",
+      "kontrolę nad szybkością wykonywania zapytań."
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Wskaż nieistniejący parametr konfiguracji routingów:",
+    "options": [
+      "path",
+      "slug",
+      "defaults",
+      "requirements"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Klasa kontrolera w Symfony:",
+    "options": [
+      "może być zwykłą klasą bazową lub dziedziczyć po AbstractController;",
+      "musi dziedziczyć po AbstractController;",
+      "musi być klasą bazową i być zakończona na „Controller\";",
+      "musi dziedziczyć po AbstractController i być zakończona na „Controller\"."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "W jaki sposób w Symfony można konfigurować routingi?",
+    "options": [
+      "poprzez atrybuty — wymaga doinstalowania pakietu doctrine/attributes",
+      "poprzez adnotacje — wymaga doinstalowania pakietu doctrine/annotations",
+      "poprzez YAML — wymaga doinstalowania pakietu doctrine/yaml",
+      "poprzez YAML, XML, PHP — wymaga doinstalowania pakietu doctrine/loader"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób w routingach Symfony oznacza się parametry w ścieżce?",
+    "options": [
+      "poprzez nawiasy kwadratowe, np. /blog/[page]",
+      "poprzez nawiasy klamrowe, np. /blog/{page}",
+      "poprzez tzw. mustache, np. /blog/{{page}}",
+      "poprzez dwukropki, np. /blog/:page:"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób podłączyć Twig do własnej klasy serwisu?",
+    "options": [
+      "poprzez autowiring w metodzie, np. mojaMetoda(Twig\\Twig $twig)",
+      "poprzez autowiring w konstruktorze, np. mojaMetoda(Twig\\Environment $twig)",
+      "poprzez autowiring w konstruktorze, np. __construct(Twig\\Twig $twig)",
+      "poprzez autowiring w konstruktorze, np. __construct(Twig\\Environment $twig)"
+    ],
+    "correct": [3]
+  },
+  {
+    "question": "Na ilu kontenerach standardowo oparta zostałaby aplikacja złożona z APACHE, PHP oraz MySQL?",
+    "options": [
+      "Na jednym, tzw. LAMP.",
+      "Na dwóch lub więcej, MySQL osobno od reszty.",
+      "Nie da się serwować PHP z kontenerów."
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "W jaki sposób przetworzyć wejście użytkownika i pobrać dane z formularza do encji w aplikacji monolitycznej?",
+    "options": [
+      "$form->handleRequest()",
+      "$form->submit()",
+      "$form->fill()",
+      "$form->getData()"
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "W jaki sposób w komendach CLI należy drukować komunikaty na wyjście?",
+    "options": [
+      "echo",
+      "$output->writeln()",
+      "$cli->writeln()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Jaką metodę formularzy Symfony można wykorzystać do wypełnienia encji własnymi danymi?",
+    "options": [
+      "$form->handleRequest()",
+      "$form->submit()",
+      "$form->fill()"
+    ],
+    "correct": [1]
+  },
+  {
+    "question": "Który wzorzec projektowy definiuje rodzinę algorytmów, hermetyzuje każdy z nich i czyni je wymiennymi?",
+    "options": [
+      "dekorator",
+      "enkapsulator",
+      "strategia",
+      "bitwa"
+    ],
+    "correct": [2]
+  },
+  {
+    "question": "Wskaż nieprawidłowe zdanie:",
+    "options": [
+      "TypeScript stanowi podzbiór JavaScript.",
+      "TypeScript stanowi nadzbiór JavaScript.",
+      "TypeScript wprowadza do JS typy statyczne.",
+      "TypeScript jest kompilowany do JavaScript a nie do bytecode."
+    ],
+    "correct": [0]
+  },
+  {
+    "question": "Kod w jakiej wersji JavaScript można uzyskać automatycznie za pomocą TypeScript? 1) ES3, 2) ES5, 3) ES6, 4) ES2015, 5) ES2016, 6) ESNext",
+    "options": [
+      "(1), (2), (3)",
+      "(4), (5), (6)",
+      "(6)",
+      "Wszystkie od (1) - (6)"
+    ],
+    "correct": [3]
+  }
+]

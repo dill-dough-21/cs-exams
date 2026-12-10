@@ -107,6 +107,11 @@
           "name": "Systemy mobile",
           "file": "data/pytaniaSystemyMobilne.json",
           "description": "Pytania z Systemów Mobilnych(Unit 1,2,3,4,6 + baza z wykładów)"
+        },
+        {
+          "name": "Aplikacje Internetowe(IO)",
+          "file": "data/pytaniaAplikacjeInternetowe(IO).json",
+          "description": "Pytania z Aplikacji Internetowych(IO)+wybrane z AI1 i AI2 pokrywające się tematycznie"
         }
       ]
     }
