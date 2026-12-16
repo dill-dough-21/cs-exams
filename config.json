@@ -97,11 +97,6 @@
           "name": "Modelowanie i symulacja systemow Baza",
           "file": "data/pytaniaMISSlatex.json",
           "description": "Pytania z Modelowania i symulacji systemow baza"
-        },
-        {
-          "name": "Aplikacje Internetowe 2",
-          "file": "data/pytaniaAI2.json",
-          "description": "Pytania z Aplikacji Internetowych 2"
         }
       ]
     },
@@ -117,6 +112,11 @@
           "name": "Aplikacje Internetowe(IO)",
           "file": "data/pytaniaAplikacjeInternetowe(IO).json",
           "description": "Pytania z Aplikacji Internetowych(IO)+wybrane z AI1 i AI2 pokrywające się tematycznie"
+        },
+        {
+          "name": "Aplikacje Internetowe 2",
+          "file": "data/pytaniaAI2.json",
+          "description": "Pytania z Aplikacji Internetowych 2"
         }
       ]
     }
