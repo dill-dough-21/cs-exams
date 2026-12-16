@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "zerowka-01",
+    "category": "Symfony",
+    "question": "Co musi zwracać akcja kontrolera w symfony?",
+    "options": {
+      "A": "Obiekt klasy Request.",
+      "B": "obiekt klasy Response.",
+      "C": "Szablon TWIG lub JSON.",
+      "D": "Nazwę szablonu."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Akcja klasycznego kontrolera przygotowuje obiekt Response lub obiekt jego podklasy, np. JsonResponse.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 1
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848540.jpg",
+        "number": 3
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 1,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-02",
+    "category": "Symfony",
+    "question": "Która metoda klasy Symfony\\Component\\HttpFoundation\\Request umożliwia pobranie wartości z tablicy $_GET?",
+    "options": {
+      "A": "$request->get('foo', 'bar')",
+      "B": "$request->request->get('foo', 'bar')",
+      "C": "$request->query->get('foo', 'bar')",
+      "D": "$request->post->get('foo', 'bar')"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Właściwość query odpowiada parametrom zapytania URL ($_GET). Drugi argument metody get() jest wartością domyślną.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 2
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848511.jpg",
+        "number": 4
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 2,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-03",
+    "category": "Symfony",
+    "question": "W jaki sposób do akcji kontrolera w symfony przekazać wartość domyślną parametru?",
+    "options": {
+      "A": "Poprzez określenie wartości domyślnej w parametrze w ścieżce, np. /blog/{page=2}",
+      "B": "Poprzez parametr defaults w konfiguracji routingu.",
+      "C": "Poprzez przekazanie odpowiedniej wartości deklaracji metody akcji kontrolera, np. funAction($page = 2){..}",
+      "D": "Żadne z powyższych."
+    },
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Można użyć opcji defaults w konfiguracji trasy lub domyślnej wartości argumentu w sygnaturze akcji. Składnia inline używa znaku ?, np. /blog/{page?2}.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 3
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848456.jpg",
+        "number": 6
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/5.x/routing.html"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-04",
+    "category": "Symfony",
+    "question": "W jaki sposób w Szablonie TWIG wygenerować ścieżkę względną do innej podstrony?",
+    "options": {
+      "A": "Poprzez funkcję url().",
+      "B": "Poprzez funkcję path().",
+      "C": "Poprzez funkcję link().",
+      "D": "Poprzez funkcję route()."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Funkcja path() generuje ścieżkę na podstawie nazwy trasy i opcjonalnych parametrów. Pełny adres z domeną generuje url().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 4
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848427.jpg",
+        "number": 7
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 4,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://symfony.com/doc/5.x/routing.html"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-05",
+    "category": "Symfony",
+    "question": "W jaki sposób w routingu Symfony wskazać wersję językową odpowiedzi?",
+    "options": {
+      "A": "Poprzez parametr _locale.",
+      "B": "Poprzez parametr _lng.",
+      "C": "Poprzez parametr _language.",
+      "D": "Poprzez parametr _trans."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Specjalny parametr _locale określa ustawienia językowe żądania i może służyć do wyboru tłumaczenia.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 5
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848372.jpg",
+        "number": 9
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 5,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-06",
+    "category": "Doctrine",
+    "question": "W jaki sposób usunąć encję w Symfony / Doctrine?",
+    "options": {
+      "A": "$encja->delete()",
+      "B": "$encja->remove()",
+      "C": "$entityManager->delete($encja)",
+      "D": "$entityManager->remove($encja)"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Wywołanie remove() oznacza encję do usunięcia. Operacja jest zapisywana w bazie po flush().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 6
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848332.jpg",
+        "number": 10
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 6,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://www.doctrine-project.org/projects/doctrine-orm/en/current/reference/working-with-objects.html"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-07",
+    "category": "Symfony",
+    "question": "W jaki sposób przetworzyć wejście użytkownika i pobrać dane z formularza do encji w aplikacji monolitycznej?",
+    "options": {
+      "A": "$form->handleRequest()",
+      "B": "$form->submit()",
+      "C": "$form->fill()",
+      "D": "$form->getData()"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "handleRequest($request) rozpoznaje przesłany formularz, odczytuje dane z żądania i mapuje je na powiązany obiekt. submit() służy do jawnego przekazania danych.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 7
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848305.jpg",
+        "number": 11
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 7,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://symfony.com/doc/current/forms.html"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-08",
+    "category": "Symfony",
+    "question": "Która z ról jest niepoprawna w hierarchii ról w symfony.",
+    "options": {
+      "A": "ROLE_ADMIN.",
+      "B": "ROLE_USER.",
+      "C": "ROLE_PRINT_LIST",
+      "D": "Wszystkie powyższe role są poprawne."
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Każda podana nazwa ma wymagany prefiks ROLE_. Hierarchię i dziedziczenie ról określa konfiguracja aplikacji.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 8
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848278.jpg",
+        "number": 12
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/current/security.html#hierarchical-roles"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-09",
+    "category": "Laravel",
+    "question": "W jaki sposób zarządza się w laravel routingami?",
+    "options": {
+      "A": "Poprzez adnotację nad kontrolerami.",
+      "B": "Poprzez plik routing.yaml.",
+      "C": "Przez fasadę Route w plikach php katalog routes.",
+      "D": "Żadne z powyższym."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Fasada Route udostępnia metody takie jak Route::get(), używane w plikach tras, np. routes/web.php.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 9
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848251.jpg",
+        "number": 13
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 9,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-10",
+    "category": "Laravel",
+    "question": "Wskaż poprawną składnię dyrektywy warunkowej w Blade.",
+    "options": {
+      "A": "@if( … )",
+      "B": "{{ if( … ) }}",
+      "C": "{% if( … ) %}",
+      "D": "{# if( … ) #}"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "W Blade warunek otwiera @if (...), a zamyka @endif. Dostępne są też @elseif i @else.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 10
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848223.jpg",
+        "number": 14
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 10,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "zerowka-11",
+    "category": "Java",
+    "question": "Czym jest Garbage Collection w Javie?",
+    "options": {
+      "A": "Typ kolekcji do przechowywania obiektów niepotrzebnych do aktualnego działania programu.",
+      "B": "Typ kolekcji do przechowywania obiektów do usunięcia.",
+      "C": "Mechanizm wykrywający obiekty nie potrzebne do dalszego działania programu i usuwający je z pamięci.",
+      "D": "Mechanizm czyszczący pamięć po zakończeniu działania programu."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Garbage collector automatycznie odzyskuje pamięć zajmowaną przez obiekty nieosiągalne dla działającego programu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 11
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848195.jpg",
+        "number": 15
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Java-Web.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zerowka-12",
+    "category": "Java",
+    "question": "Czego aplikacje Java SE wymagają do działania?",
+    "options": {
+      "A": "Serwera aplikacji.",
+      "B": "Środowiska Uruchomieniowego. (tzw. maszyny wirtualnej)",
+      "C": "Systemu operacyjnego z graficznym interfejsem użytkownika.",
+      "D": "Procesora CPU obsługą wirtualizacji."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Typowa aplikacja Java SE uruchamia skompilowany kod na maszynie wirtualnej JVM, która jest częścią środowiska uruchomieniowego.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 12
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848142.jpg",
+        "number": 16
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848168.jpg",
+        "number": 16
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Java-Web.pdf",
+        "pages": [
+          8,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zerowka-13",
+    "category": "Spring",
+    "question": "Spring Boot to:",
+    "options": {
+      "A": "Domyślny Spring, silnik szablonów (template engine) Dla widoków aplikacji webowej.",
+      "B": "Pakiet wspomagający szybkie wytwarzanie aplikacji z użyciem Spring Framework",
+      "C": "Serwer aplikacji tworzonych z użyciem Spring.",
+      "D": "Mechanizm zarządzania konfiguracją w aplikacji Spring Framework."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Spring Boot przyspiesza tworzenie i uruchamianie aplikacji Spring. Oferuje m.in. automatyczną konfigurację i zestawy zależności startowych.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 13
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848116.jpg",
+        "number": 17
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-Framework.pdf",
+        "pages": [
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zerowka-14",
+    "category": "Spring Data",
+    "question": "Query Methods w Spring Data to:",
+    "options": {
+      "A": "Metody obsługujące operacje na dane zdefiniowane w interfejsie repozytorium CrudRepository.",
+      "B": "Metody repozytoria pozwalające przekazać zapytania do bazy danych poprzez parametr ich wywołania.",
+      "C": "Metody w klasach typu serwis oznaczone adnotacją @QueryMethod.",
+      "D": "Metody w repozytoriach, których nazwy są jednocześnie definicją zapytania do bazy danych."
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Spring Data potrafi wyprowadzić zapytanie z nazwy metody repozytorium, np. findByLastName wyszukuje według właściwości lastName.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 14
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848062.jpg",
+        "number": 19
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-framework-part2.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-01",
+    "category": "WSL",
+    "question": "Wskaż zdanie prawdziwe:",
+    "options": {
+      "A": "System WSL 2 oparty jest o lekką maszynę wirtualną.",
+      "B": "System WSL 2 oparty jest o maszynę wirtualną Vmware.",
+      "C": "System WSL 2 oparty jest o maszynę wirtualną VirtualBox.",
+      "D": "System WSL 2 oparty jest o zestaw przetłumaczonych natywnych instrukcji jądra."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "WSL 2 uruchamia rzeczywiste jądro Linuksa w lekkiej, zarządzanej przez Windows maszynie wirtualnej.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 1
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/wsl/compare-versions"
+      }
+    ]
+  },
+  {
+    "id": "inne-02",
+    "category": "Docker",
+    "question": "Która komenda utworzy tymczasowy kontener z dystrybucją Centos 8 i pozwoli pracować w konsoli bash?",
+    "options": {
+      "A": "docker run --rm -ti centos:8 bash",
+      "B": "docker run --rm centos:8 bash",
+      "C": "docker exec --rm -ti centos:8 bash",
+      "D": "docker exec --rm centos:8 bash"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "docker run tworzy i uruchamia kontener. Flagi -i i -t utrzymują wejście i przydzielają terminal, a --rm usuwa kontener po zakończeniu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 2
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://docs.docker.com/reference/cli/docker/container/run/"
+      }
+    ]
+  },
+  {
+    "id": "inne-03",
+    "category": "Composer",
+    "question": "Które pliki i katalogi związane z Composer należy zapisywać do systemu kontroli wersji?",
+    "options": {
+      "A": "tylko composer.json",
+      "B": "composer.json i composer.lock",
+      "C": "tylko package.json",
+      "D": "package.json i package-lock.json"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "composer.json opisuje wymagania projektu. composer.lock zapisuje rozstrzygnięte wersje zależności, co pozwala odtworzyć instalację przez composer install.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 3
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://getcomposer.org/doc/01-basic-usage.md"
+      }
+    ]
+  },
+  {
+    "id": "inne-04",
+    "category": "Symfony",
+    "question": "Która metoda klasy Symfony\\Component\\HttpFoundation\\Request umożliwia pobranie ścieżki wywołania skryptu na stronie?",
+    "options": {
+      "A": "$request->getPathInfo()",
+      "B": "$request->getQuery()",
+      "C": "$request->getQueryString()",
+      "D": "$request->getExecutionString()"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "getPathInfo() zwraca ścieżkę żądania, np. /blog, bez parametrów query. Parametry następujące po ? odczytuje getQueryString().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 4
+      },
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4785.JPG",
+        "number": 3
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/current/components/http_foundation.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-05",
+    "category": "MVC",
+    "question": "Kontroler odpowiada za:",
+    "options": {
+      "A": "wyświetlanie danych odpowiedzi",
+      "B": "pobieranie danych z bazy danych",
+      "C": "przetwarzanie danych wejściowych i przygotowanie odpowiedzi",
+      "D": "kontrolę nad szybkością wykonywania zapytań."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Kontroler obsługuje żądanie, koordynuje przetwarzanie danych i przygotowuje odpowiedź, np. przekazując wynik do widoku.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 5
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/current/controller.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-06",
+    "category": "Symfony",
+    "question": "W projekcie nie przewiduje się aktualizacji wersji Symfony przez co najmniej rok. Którą wersję wybrać?",
+    "options": {
+      "A": "CURRENT",
+      "B": "MASTER",
+      "C": "LTS",
+      "D": "c"
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Wydanie LTS ma dłuższy okres wsparcia, co ma znaczenie, gdy przez dłuższy czas nie planuje się zmiany wersji frameworka.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 6
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/releases"
+      }
+    ]
+  },
+  {
+    "id": "inne-07",
+    "category": "Symfony",
+    "question": "Wskaż nieistniejący klucz konfiguracji trasy Symfony w YAML.",
+    "options": {
+      "A": "path",
+      "B": "slug",
+      "C": "defaults",
+      "D": "requirements"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "W YAML opcje trasy obejmują path, defaults i requirements. slug może być nazwą parametru ścieżki, np. /blog/{slug}. Na zdjęciu zapisano także default w liczbie pojedynczej, co dawało drugi błędny klucz. Tutaj poprawiono go na defaults.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 7
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848483.jpg",
+        "number": 5
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/5.x/routing.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-08",
+    "category": "Symfony",
+    "question": "Klasa kontrolera w Symfony:",
+    "options": {
+      "A": "może być zwykłą klasą bazową lub dziedziczyć po AbstractController",
+      "B": "musi dziedziczyć po AbstractController",
+      "C": "musi być klasą bazową i być zakończona na „Controller\"",
+      "D": "musi dziedziczyć po AbstractController i być zakończona na „Controller\"."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Kontroler może być zwykłą klasą. Dziedziczenie po AbstractController zapewnia dostęp do metod pomocniczych, np. render() i redirectToRoute().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 8
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/current/controller.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-09",
+    "category": "Symfony",
+    "question": "Które stwierdzenie o konfiguracji routingu w Symfony 5.x jest prawdziwe?",
+    "options": {
+      "A": "poprzez atrybuty — wymaga doinstalowania pakietu doctrine/attributes",
+      "B": "poprzez adnotacje — wymaga doinstalowania pakietu doctrine/annotations",
+      "C": "poprzez YAML — wymaga doinstalowania pakietu doctrine/yaml",
+      "D": "poprzez YAML, XML, PHP — wymaga doinstalowania pakietu doctrine/loader"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "W Symfony 5.x przy użyciu adnotacji PHPDoc wykorzystywano doctrine/annotations. Atrybuty PHP 8 są natywną funkcją języka, a konfiguracja w YAML, XML i PHP nie wymaga wymienionych pakietów Doctrine.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 9
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://symfony.com/doc/5.x/routing.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-10",
+    "category": "Symfony",
+    "question": "Co trzeba zrobić, aby w poniższym przykładzie dane z przesłanego formularza trafiły do zmiennej $location?\n\n$location = new Location();\n$form = $this->createForm(LocationType::class, $location);\n$form->handleRequest($request);",
+    "options": {
+      "A": "$location = $form->fill()",
+      "B": "$location = $form->getAll()",
+      "C": "$location = $form->handle()",
+      "D": "wartości do $location wstawiane są automatycznie"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Formularz został powiązany z obiektem $location w createForm(). Po przesłaniu formularza handleRequest() zapisuje zmapowane dane w tym obiekcie.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 10
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 10,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://symfony.com/doc/current/forms.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-11",
+    "category": "Symfony",
+    "question": "W jaki sposób w routingach Symfony oznacza się parametry w ścieżce?",
+    "options": {
+      "A": "poprzez nawiasy kwadratowe, np. /blog/ [page]",
+      "B": "poprzez nawiasy klamrowe, np. /blog/{page}",
+      "C": "poprzez tzw. mustache, np. /blog/{{page}}",
+      "D": "poprzez dwukropki, np. /blog/ : page:"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Nazwany parametr w ścieżce umieszcza się w nawiasach klamrowych, np. w /blog/{page} parametr nazywa się page.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 11
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "ZERÓWKA",
+        "number": 4,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://symfony.com/doc/5.x/routing.html"
+      }
+    ]
+  },
+  {
+    "id": "inne-12",
+    "category": "Symfony",
+    "question": "W jaki sposób podłączyć Twig do własnej klasy serwisu?",
+    "options": {
+      "A": "poprzez autowiring w metodzie, np. mojaMetoda(Twig\\Twig $twig)",
+      "B": "poprzez autowiring w konstruktorze, np. mojaMetoda(Twig\\Environment $twig)",
+      "C": "poprzez autowiring w konstruktorze, np. __construct(Twig\\Twig $twig)",
+      "D": "poprzez autowiring w konstruktorze, np. __construct(Twig\\Environment $twig)"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Autowiring dostarcza serwis Twig po typie Twig\\Environment podanym w parametrze konstruktora __construct().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 12
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848399.jpg",
+        "number": 8
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 12,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "inne-13",
+    "category": "Java",
+    "question": "Ze względu na sposób wykonania kodu Java jest językiem:",
+    "options": {
+      "A": "Interpretowanym",
+      "B": "Kompilowanym do kodu maszynowego",
+      "C": "Kompilowanym do bajtowego kodu pośredniego",
+      "D": "Kompilowanym do asemblera."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Kompilator javac zapisuje kod pośredni w plikach .class. Maszyna wirtualna JVM wykonuje ten kod.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 13
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Java-Web.pdf",
+        "pages": [
+          8,
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-14",
+    "category": "Java",
+    "question": "Pola w klasie mające typ prosty są domyślnie inicjalizowane:",
+    "options": {
+      "A": "w zależności od typu wartością 0 lub false",
+      "B": "wartością null",
+      "C": "wartością undefined",
+      "D": "musi im zostać przypisana wartość w konstruktorze klasy."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Niezainicjalizowane pola typu prostego mają wartość domyślną zależną od typu, np. liczby mają zero, a boolean ma false.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 14
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Java-Web.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-15",
+    "category": "Java",
+    "question": "Apache Maven to:",
+    "options": {
+      "A": "biblioteka dla języka Java do obsługi XML",
+      "B": "biblioteka dla języka Java do obsługi protokołu HTTP",
+      "C": "serwer aplikacyjny pozwalający na uruchomienie aplikacji webowych",
+      "D": "narzędzie automatyzujące budowę oprogramowania na platformę Java."
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Maven automatyzuje budowanie projektów i zarządzanie zależnościami. Konfigurację projektu zapisuje się w pom.xml.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 15
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Java-Web.pdf",
+        "pages": [
+          23,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-16",
+    "category": "Spring",
+    "question": "Czym jest Spring Framework?",
+    "options": {
+      "A": "Serwer aplikacji dla języka Java",
+      "B": "Biblioteka dla języka Java wspomagająca budowanie aplikacji webowych",
+      "C": "Framework do budowy aplikacji webowych w języku Java",
+      "D": "Framework do budowy dowolnych aplikacji w języku Java."
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Spring jest frameworkiem ogólnego przeznaczenia dla aplikacji w Javie. Spring MVC to jedna z jego części przeznaczona do aplikacji webowych.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 16
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-Framework.pdf",
+        "pages": [
+          2,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-17",
+    "category": "Spring",
+    "question": "W jaki sposób metody kontrolera MVC w aplikacji Spring wskazują widok do załadowania:",
+    "options": {
+      "A": "Zwracając jego nazwę.",
+      "B": "plik z szablonem widoku musi mieć taką samą nazwę jak metoda kontrolera",
+      "C": "musi być to zdefiniowane w pliku konfiguracyjnym application.properties.",
+      "D": "definiowane jest to w klasie konfiguracyjnej z adnotacją @Configuration"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Metoda klasycznego kontrolera MVC może zwrócić napis z logiczną nazwą widoku. Spring rozwiązuje tę nazwę do odpowiedniego szablonu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 17
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848089.jpg",
+        "number": 18
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-Framework.pdf",
+        "pages": [
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-18",
+    "category": "Spring",
+    "question": "Odwrócone sterowanie (Inversion of Control) to:",
+    "options": {
+      "A": "Idea przekazywania kontroli nad obiektami lub porcjami programu frameworkowi",
+      "B": "Technika wykonywania testów integracyjnych aplikacji",
+      "C": "Wzorzec projektowy stosowany do budowy kontrolerów aplikacji webowej",
+      "D": "Wzorzec projektowy stosowany w mechanizmach mapowania obiektowo-relacyjnego (ORM)."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "IoC polega na przekazaniu frameworkowi kontroli nad wywołaniem kodu lub cyklem życia obiektów. Spring realizuje tę ideę m.in. przez wstrzykiwanie zależności.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 18
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-Framework.pdf",
+        "pages": [
+          6,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-19",
+    "category": "Spring Data",
+    "question": "Spring Data to :",
+    "options": {
+      "A": "Interfejs programistyczny dedykowany obsłudze baz danych typu relacyjnego",
+      "B": "Interfejs programistyczny realizujący techniki mapowania obiektowo-relacyjnego",
+      "C": "Interfejs programistyczny pozwalający na obsłużenie dowolnych magazynów danych",
+      "D": "Interfejs programistyczny dedykowany obsłudze baz danych typu NoSQL."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Spring Data zapewnia wspólne abstrakcje dostępu do różnych obsługiwanych magazynów, w tym baz relacyjnych i NoSQL.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 19
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-framework-part2.pdf",
+        "pages": [
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-20",
+    "category": "Spring Data",
+    "question": "Klasy domenowe (reprezentujące dane zapisywane w bazie) w Spring Data JPA:",
+    "options": {
+      "A": "muszą być oznaczone adnotacją @Entity",
+      "B": "muszą być oznaczone adnotacją @Document",
+      "C": "muszą być oznaczone adnotacją @Domain",
+      "D": "nie wymagają żadnej specjalnej adnotacji, muszą jedynie posiadać publiczne metody get- i set- dla wszystkich swoich pól prywatnych."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "W pokazanym mapowaniu adnotacyjnym JPA @Entity oznacza klasę encji zapisywanej w bazie danych.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 20
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-framework-part2.pdf",
+        "pages": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-21",
+    "category": "Spring Data",
+    "question": "Spring Data REST pozwala na automatyczne tworzenie webserwisów REST, które:",
+    "options": {
+      "A": "obsługują wyłącznie pobieranie danych (GET) ze wsparciem dla paginacji i sortowania",
+      "B": "obsługują wyłącznie pobieranie danych (GET) bez wsparcia dla paginacji i sortowania",
+      "C": "obsługują pobieranie danych (GET) ze wsparciem dla paginacji i sortowania oraz zapis, aktualizację i usuwanie danych (POST, PUT, DELETE)",
+      "D": "obsługują pobieranie danych (GET) bez wsparcia dla paginacji i sortowania oraz zapis, aktualizację i usuwanie danych (POST, PUT, DELETE)."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Spring Data REST wystawia operacje repozytorium pod adresami REST. Kolekcje mogą być stronicowane i sortowane, a operacje zapisu obejmują m.in. POST, PUT, PATCH i DELETE.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 21
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Spring-framework-part2.pdf",
+        "pages": [
+          10,
+          20,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-22",
+    "category": "Angular",
+    "question": "Angular jest:",
+    "options": {
+      "A": "Frameworkiem do budowy aplikacji SPA napisanym w TypeScript",
+      "B": "Frameworkiem do budowy aplikacji SPA napisanym w JavaScript",
+      "C": "Biblioteką służącą do tworzenia interfejsów użytkownika aplikacji SPA napisaną w TypeScript",
+      "D": "Biblioteką służącą do tworzenia interfejsów użytkownika aplikacji SPA napisaną w JavaScript."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Angular jest frameworkiem do tworzenia aplikacji jednostronicowych. Angular 2 został przepisany w TypeScript.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 22
+      },
+      {
+        "path": "Egzamin/Zerówka/1668769848033.jpg",
+        "number": 21
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular.pdf",
+        "pages": [
+          2,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-23",
+    "category": "Angular",
+    "question": "Komponent w Angular:",
+    "options": {
+      "A": "Podstawowy element budowy aplikacji. Zawiera gotowe do użycia funkcjonalności",
+      "B": "Definiuje autonomiczne widoki prezentujące elementy interfejsu użytkownika",
+      "C": "Dostarcza funkcjonalności i logikę nie związaną bezpośrednio z widokami",
+      "D": "Zapewnia asynchroniczną komunikację z użyciem protokołu HTTP"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Komponent łączy klasę TypeScript z szablonem HTML i reprezentuje wydzieloną część interfejsu użytkownika.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 23
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular.pdf",
+        "pages": [
+          3,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-24",
+    "category": "Angular",
+    "question": "Klasy serwisu w Angular:",
+    "options": {
+      "A": "Oznaczone są dekoratorem @Service",
+      "B": "Oznaczone są dekoratorem @Injectable",
+      "C": "Nie muszą być oznaczane żadnym dekoratorem",
+      "D": "Muszą zostać zadeklarowane w module aplikacji"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "W przykładach wykładowych klasy serwisów oznacza się dekoratorem @Injectable, który współpracuje z mechanizmem wstrzykiwania zależności.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 24
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular.pdf",
+        "pages": [
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-25",
+    "category": "Angular",
+    "question": "Który zapis jest nieprawidłowy, jeżeli właściwość komponentu o nazwie imgName zawiera nazwę pliku ze zdjęciem do wyświetlenia w widoku",
+    "options": {
+      "A": "<img src=\"imgName\">",
+      "B": "<img src=\"{{imgName}}\">",
+      "C": "<img [src]=\"imgName\">"
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "src=\"imgName\" przekazuje dosłowny tekst. Interpolacja {{imgName}} i wiązanie [src]=\"imgName\" pobierają wartość z właściwości komponentu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 25
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part2.pdf",
+        "pages": [
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-26",
+    "category": "Angular",
+    "question": "Wskaż prawidłowe użycie strukturalnej dyrektywy warunkowej:",
+    "options": {
+      "A": "<div [ngIf]=\"n < 10\">I can show you that</div>",
+      "B": "<div *ngIf=\"n < 10\">I can show you that</div>",
+      "C": "<div ngIf=\"n < 10\">I can show you that</div>",
+      "D": "<div ngIf=\"{{n < 10}}\">I can show you that</div>"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Zapis *ngIf dodaje element do DOM, gdy warunek jest prawdziwy, i usuwa go, gdy warunek jest fałszywy. Na wykładzie użyto właśnie składni z gwiazdką.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 26
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part2.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inne-27",
+    "category": "Angular",
+    "question": "Wskaż prawidłowe dwukierunkowe wiązanie w widoku z właściwością klasy komponentu o nazwie property:",
+    "options": {
+      "A": "[(ngModule)]=\"property\"",
+      "B": "[(ngModel)]=\"property\"",
+      "C": "{{property}}",
+      "D": "[value]=\"property\""
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "[(ngModel)] przekazuje wartość modelu do pola i aktualizuje model, gdy użytkownik zmieni wartość pola. Wymaga dostępności dyrektywy z FormsModule.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "INNE",
+        "number": 27
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part2.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wyklady-01",
+    "category": "Symfony",
+    "question": "W jaki sposób w komendach Symfony Console należy drukować komunikaty na wyjście?",
+    "options": {
+      "A": "echo",
+      "B": "$output->writeln()",
+      "C": "$cli->writeln()"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Metoda writeln() interfejsu wyjścia Symfony Console wypisuje tekst i dodaje znak nowej linii.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "Z WYKŁADÓW",
+        "number": 1
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "Z WYKŁADÓW",
+        "number": 1,
+        "material": "Ilustracja osadzona w dokumencie"
+      }
+    ]
+  },
+  {
+    "id": "wyklady-02",
+    "category": "Symfony",
+    "question": "Jaką metodą formularza Symfony można jawnie przekazać własne dane do powiązanej encji?",
+    "options": {
+      "A": "$form->handleRequest()",
+      "B": "$form->submit()",
+      "C": "$form->fill()"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "submit($data) pozwala bezpośrednio przekazać tablicę danych do formularza, który mapuje je na powiązany obiekt.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "Z WYKŁADÓW",
+        "number": 2
+      },
+      {
+        "path": "Egzamin/Kopia Pytania.docx",
+        "section": "Pytania z wykładów",
+        "number": 5
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Egzamin/Pytania.docx",
+        "section": "Z WYKŁADÓW",
+        "number": 2,
+        "material": "Ilustracja osadzona w dokumencie"
+      },
+      {
+        "url": "https://symfony.com/doc/current/forms.html"
+      }
+    ]
+  },
+  {
+    "id": "wyklady-03",
+    "category": "Docker",
+    "question": "Na ilu kontenerach standardowo oparto by aplikację złożoną z Apache, PHP i MySQL?",
+    "options": {
+      "A": "Na jednym, tzw. LAMP.",
+      "B": "Na dwóch lub więcej, z MySQL osobno od reszty.",
+      "C": "Nie da się serwować PHP z kontenerów."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Typowa konfiguracja rozdziela aplikację webową i bazę na osobne usługi, np. Apache z PHP w jednym kontenerze oraz MySQL w drugim.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Kopia Pytania.docx",
+        "section": "Pytania z wykładów",
+        "number": 1
+      },
+      {
+        "path": "Egzamin/Kopia Pytania(1).docx",
+        "section": "Pytania z wykładów",
+        "number": 1
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://docs.docker.com/learn/content/run-a-multi-container-app-with-compose/"
+      }
+    ]
+  },
+  {
+    "id": "2025-01",
+    "category": "Docker",
+    "question": "Która komenda pozwala wykonać polecenie w uruchomionym kontenerze?",
+    "options": {
+      "A": "docker run",
+      "B": "docker exec",
+      "C": "docker compose",
+      "D": "docker go"
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "docker exec uruchamia dodatkowy proces w działającym kontenerze. Polecenie przyjmuje nazwę lub identyfikator kontenera oraz polecenie do wykonania.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4793.JPG",
+        "number": 1
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://docs.docker.com/reference/cli/docker/container/exec/"
+      }
+    ]
+  },
+  {
+    "id": "2025-08",
+    "category": "Doctrine",
+    "question": "Jaki będzie wynik działania kodu, zakładając, że istnieje rekord o ID 1 i jego nazwa jest inna niż „Szczecin”?\n\n$location = $locationRepository->find(1);\n$location->setName(\"Szczecin\");\n$entityManager->flush();",
+    "options": {
+      "A": "Do tabeli location zostanie dodany nowy wpis o nazwie Szczecin.",
+      "B": "Istniejący wpis w tabeli location zostanie zaktualizowany.",
+      "C": "Istniejący wpis w tabeli location zostanie usunięty.",
+      "D": "W bazie danych nic się nie zmieni."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Repozytorium zwraca istniejącą, zarządzaną encję. flush() wykrywa zmianę mapowanego pola i zapisuje ją przez UPDATE.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4792.JPG",
+        "number": 8
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://www.doctrine-project.org/projects/doctrine-orm/en/current/reference/working-with-objects.html"
+      }
+    ]
+  },
+  {
+    "id": "2025-11",
+    "category": "Laravel",
+    "question": "Jak na poziomie modelu definiuje się relacje w Eloquent?",
+    "options": {
+      "A": "Poprzez adnotacje nad właściwościami modelu.",
+      "B": "Poprzez metody modelu zwracające wynik metod relacyjnych, np. hasMany().",
+      "C": "Poprzez gettery getRelation(Relacja::class).",
+      "D": "Żadne z powyższych."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Metoda modelu zwraca obiekt relacji utworzony np. przez $this->hasMany(...), aby zdefiniować relację jeden-do-wielu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4783.JPG",
+        "number": 11
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://laravel.com/php/docs/12.x/eloquent-relationships"
+      }
+    ]
+  },
+  {
+    "id": "2025-13",
+    "category": "React",
+    "question": "Gdzie w React zadeklarować stan współdzielony przez kilka komponentów, stosując przeniesienie stanu do góry?",
+    "options": {
+      "A": "W każdym komponencie osobno.",
+      "B": "W najdalszym wspólnym przodku, aby osiągnąć props drilling.",
+      "C": "W najbliższym wspólnym przodku.",
+      "D": "W kontekście w pobliżu głównego węzła drzewa, aby osiągnąć props drilling."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Najbliższy wspólny rodzic przechowuje jedną wersję stanu i przekazuje dzieciom potrzebne wartości oraz funkcje przez props.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4781.JPG",
+        "number": 13
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://react.dev/learn/sharing-state-between-components"
+      }
+    ]
+  },
+  {
+    "id": "2025-14",
+    "category": "React",
+    "question": "Który hook pochodzi z zewnętrznej biblioteki i rozszerza React?",
+    "options": {
+      "A": "useState()",
+      "B": "useMemo()",
+      "C": "useEffect()",
+      "D": "useSWR()"
+    },
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "useSWR() pochodzi z biblioteki SWR. useState(), useMemo() i useEffect() są wbudowanymi hookami React.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4782.JPG",
+        "number": 14
+      }
+    ],
+    "explanationSources": [
+      {
+        "url": "https://swr.vercel.app/docs/getting-started"
+      }
+    ]
+  },
+  {
+    "id": "2025-16",
+    "category": "Angular",
+    "question": "Którym dekoratorem oznacza się właściwość wejściową komponentu dostępną np. przez <app-my-comp [prop]=\"123\">?",
+    "options": {
+      "A": "@Input",
+      "B": "@Param",
+      "C": "@Injectable",
+      "D": "Wystarczy modyfikator public."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Dekorator @Input() pozwala rodzicowi przypisać właściwości komponentu wartość przez wiązanie w szablonie, np. [prop]=\"123\".",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4789.JPG",
+        "number": 16
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part2.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-17",
+    "category": "Angular",
+    "question": "Co oznacza Person w wywołaniu this.http.get<Person>('https://mojadomena.pl/api/person/1')?",
+    "options": {
+      "A": "Typ danych zwracanych w odpowiedzi.",
+      "B": "Zmienną z dodatkowymi parametrami wywołania.",
+      "C": "Zmienną z dodatkowymi nagłówkami dołączanymi do wywołania.",
+      "D": "Dane autoryzacyjne potrzebne do wykonania wywołania."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Person jest argumentem typu. Typowy wariant get<Person>() zwraca Observable<Person>, a TypeScript traktuje ciało odpowiedzi jako Person.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4788.JPG",
+        "number": 17
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          18,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-18",
+    "category": "JWT",
+    "question": "Czego nie można zrobić bez właściwego klucza kryptograficznego dla podpisanego, nieszyfrowanego JWT?",
+    "options": {
+      "A": "Odczytać zawartych w nim danych JSON.",
+      "B": "Potwierdzić autentyczności zawartych w nim danych JSON.",
+      "C": "Odczytać jego daty ważności.",
+      "D": "Wszystkiego powyższego."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Ładunek w formacie Base64URL da się odczytać bez klucza, w tym pole exp, jeśli występuje. Właściwy klucz jest potrzebny do weryfikacji podpisu i potwierdzenia autentyczności danych.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4780.JPG",
+        "number": 18
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          34,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-19",
+    "category": "JWT",
+    "question": "Kto wystawia token JWT przy autoryzowanym dostępie SPA do webserwisu REST w scenariuszu z wykładu?",
+    "options": {
+      "A": "Webserwis REST.",
+      "B": "Aplikacja SPA.",
+      "C": "Webserwis REST lub aplikacja SPA, w zależności od potrzeb.",
+      "D": "Żadne z powyższych."
+    },
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Webserwis sprawdza poświadczenia i wystawia token. Aplikacja SPA odsyła otrzymany token przy kolejnych żądaniach w nagłówku Authorization.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4787.JPG",
+        "number": 19
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          38,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-21",
+    "category": "RxJS",
+    "question": "Które stwierdzenie o bibliotece RxJS odpowiada opisowi z wykładu?",
+    "options": {
+      "A": "Stosuje imperatywny wzorzec programowania.",
+      "B": "Stosuje deklaratywny wzorzec programowania.",
+      "C": "Przetwarza strumienie danych i zdarzeń wyłącznie synchronicznie.",
+      "D": "Żadne z powyższych."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "RxJS udostępnia Observable i operatory, za pomocą których deklaruje się przekształcenia strumienia oraz reakcje na emitowane wartości.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4790.JPG",
+        "number": 21
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          26,
+          28,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-22",
+    "category": "Angular",
+    "question": "Jak skonfigurować HttpClient w aplikacji Angular z architekturą standalone?",
+    "options": {
+      "A": "Trzeba dodać główny NgModule i wykonać w nim import.",
+      "B": "Można użyć provideHttpClient() w konfiguracji dostawców aplikacji.",
+      "C": "Należy wstrzyknąć HttpClientModule w konstruktorze wybranego komponentu.",
+      "D": "Nie ma takiej możliwości."
+    },
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Wariant B na zdjęciu wskazuje dekorator komponentu. W konfiguracji z wykładu funkcję provideHttpClient() umieszcza się w providers konfiguracji aplikacji, np. przekazanej do bootstrapApplication().",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4784.JPG",
+        "number": 22
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          16
+        ]
+      },
+      {
+        "url": "https://angular.dev/errors/NG0207"
+      }
+    ]
+  },
+  {
+    "id": "2025-23",
+    "category": "RxJS",
+    "question": "Do czego służy forkJoin z biblioteki RxJS?",
+    "options": {
+      "A": "Do sekwencyjnego przetwarzania kilku asynchronicznych zadań, jedno po drugim.",
+      "B": "Do równoległego przetwarzania kilku zadań bez możliwości reakcji po ukończeniu wszystkich.",
+      "C": "Do równoległego przetwarzania kilku zadań i reakcji, gdy wszystkie się zakończą.",
+      "D": "Do wykonania zadania w sposób synchroniczny i blokujący."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "forkJoin subskrybuje źródła i po ich zakończeniu emituje ostatnią wartość z każdego z nich, o ile każde źródło wyemitowało co najmniej jedną wartość.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4791.JPG",
+        "number": 23
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular-part3.pdf",
+        "pages": [
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2025-24",
+    "category": "Angular",
+    "question": "Jaką strategię kompilacji domyślnie stosuje Angular od wersji 9 według wykładu?",
+    "options": {
+      "A": "Nie wymaga kompilacji.",
+      "B": "Just-in-Time (JIT).",
+      "C": "Ahead-of-Time (AOT).",
+      "D": "On-Cache-Time (OCT)."
+    },
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "AOT kompiluje aplikację w trakcie budowania. Przeglądarka pobiera skompilowany kod i może go uruchomić bez kompilacji szablonów podczas startu.",
+    "questionSources": [
+      {
+        "path": "Egzamin/Pytania 2025/IMG_4786.JPG",
+        "number": 24
+      }
+    ],
+    "explanationSources": [
+      {
+        "path": "Wykłady/Barłomiej Małachowski 2025/AI2-Angular.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  }
+]
