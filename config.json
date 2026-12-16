@@ -97,6 +97,11 @@
           "name": "Modelowanie i symulacja systemow Baza",
           "file": "data/pytaniaMISSlatex.json",
           "description": "Pytania z Modelowania i symulacji systemow baza"
+        },
+        {
+          "name": "Aplikacje Internetowe 2",
+          "file": "data/pytaniaAI2.json",
+          "description": "Pytania z Aplikacji Internetowych 2"
         }
       ]
     },
